@@ -1,6 +1,6 @@
 {
-  "name": "Nelson Asumbrado Portfolio",
-  "short_name": "Nelson Dev",
+  "name": "Nelson Portfolio",
+  "short_name": "Nelson",
   "description": "Full Stack Developer and System Administrator portfolio showcasing web development projects and cloud solutions",
   "start_url": "/",
   "display": "standalone",
